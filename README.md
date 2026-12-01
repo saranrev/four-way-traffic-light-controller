@@ -112,7 +112,7 @@ Each traffic signal is represented using a 3-bit output.
 
 The RTL schematic generated using Vivado represents the logic structure inferred from the Verilog design.
 
-![RTL Schematic](docs/rtl_schematic.png)
+![RTL Schematic](docs/schematic.png)
 
 ## 8. Testbench and Simulation
 
