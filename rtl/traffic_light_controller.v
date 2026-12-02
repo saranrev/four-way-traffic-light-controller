@@ -6,12 +6,12 @@ module traffic_controller(
     output reg [2:0] ew_light
 );
 
-    // Light encoding
+    
     parameter RED    = 3'b100;
     parameter YELLOW = 3'b010;
     parameter GREEN  = 3'b001;
 
-    // State encoding
+    
     parameter S0 = 2'b00;
     parameter S1 = 2'b01;
     parameter S2 = 2'b10;
@@ -19,7 +19,7 @@ module traffic_controller(
 
     reg [1:0] state;
 
-    // State transition logic
+    
     always @(posedge clk or posedge reset)
     begin
         if (reset)
@@ -36,7 +36,7 @@ module traffic_controller(
         end
     end
 
-    // Output logic (Moore FSM)
+    
     always @(*)
     begin
         case(state)
